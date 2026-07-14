@@ -1,0 +1,289 @@
+course = "mooc-programming-26"
+
+[exercises.part03-01_print_numbers]
+id = 306298
+checksum = "2e449be84bc11444cb215a6ab098c84a"
+
+[exercises.part03-02_countdown]
+id = 306280
+checksum = "4e45dd3cd748633bde4b22ca8632b67e"
+
+[exercises.part03-03_numbers]
+id = 306289
+checksum = "e32a896af5e3d901b58f2ad6700c1f01"
+
+[exercises.part03-04_powers_of_two]
+id = 306311
+checksum = "d243afe5083b0594b56da9d6762ea335"
+
+[exercises.part03-05_powers_of_base_n]
+id = 306303
+checksum = "a1f9e321d4d80f9198371b1740cf40bd"
+
+[exercises.part03-06_consecutive_sum_v1]
+id = 306306
+checksum = "ffb5e384369ab62cb24c5a703c2d7721"
+
+[exercises.part03-07_consecutive_sum_v2]
+id = 306290
+checksum = "ffc390213d6434f06219c2bdae45141b"
+
+[exercises.part03-08_string_multiplied]
+id = 306284
+checksum = "8b0b554f9b2b722386858727fa2dd8be"
+
+[exercises.part03-09_longer_string]
+id = 306282
+checksum = "564f7b70e52ded1de72979d11e6b31b2"
+
+[exercises.part03-10_end_to_beginning]
+id = 306307
+checksum = "37b30b41e4adec3f278a0a6539a082e8"
+
+[exercises.part03-11_second_and_second_to_last]
+id = 306304
+checksum = "5b0e6942de59bcc07914d49f6a64b07d"
+
+[exercises.part03-12_line_of_hashes]
+id = 306299
+checksum = "7863c0a44371801ef8a71266777ca25c"
+
+[exercises.part03-13_rectangle_of_hashes]
+id = 306294
+checksum = "31eec49ad648df446c2c0737d2ff9291"
+
+[exercises.part03-14_underlining]
+id = 306310
+checksum = "106cb15748ce0686edf7462fb3301388"
+
+[exercises.part03-15_right_aligned]
+id = 306296
+checksum = "f70f975cf0221d9400892681c254d9a6"
+
+[exercises.part03-16_framed_word]
+id = 306302
+checksum = "23488626f2c827bf349970790afa5609"
+
+[exercises.part03-17_substrings_part_1]
+id = 306278
+checksum = "7dbfb40a3a2669559706884fc52bbc9b"
+
+[exercises.part03-18_substrings_part_2]
+id = 306283
+checksum = "59777c0a17138c1ab2637878c08c362b"
+
+[exercises.part03-19_does_it_contain_vowels]
+id = 306288
+checksum = "e876891d798c9d9b2d8e68bf39093db3"
+
+[exercises.part03-20_find_first_substring]
+id = 306295
+checksum = "6d23f21b628ddc0f3a0d8d9273097639"
+
+[exercises.part03-21_find_all_substrings]
+id = 306309
+checksum = "657192994a8394e5e11fb0a426713e29"
+
+[exercises.part03-22_second_occurrence]
+id = 306286
+checksum = "549ed8dc3d105af29e85e2856786f99e"
+
+[exercises.part03-23_multiplication]
+id = 306300
+checksum = "dfff5789c46d665f8427283592339b1c"
+
+[exercises.part03-24_first_letters_of_words]
+id = 306292
+checksum = "60d9be3d3c42e0b644db925812cf4129"
+
+[exercises.part03-25_factorial]
+id = 306279
+checksum = "496d47dd9606bc75722a0e597967c014"
+
+[exercises.part03-26_flip_the_pairs]
+id = 306285
+checksum = "15028d97920c2f76930c20b923d867a6"
+
+[exercises.part03-27_taking_turns]
+id = 306291
+checksum = "a93c65a057700971b0888e52cfb10f3b"
+
+[exercises.part03-28_seven_brothers]
+id = 306287
+checksum = "fa74150294bc0cc8c7cfb2be5844181a"
+
+[exercises.part03-29_first_character]
+id = 306305
+checksum = "f60b463e687643f00df3ca0d89db20b4"
+
+[exercises.part03-30_mean]
+id = 306281
+checksum = "0b58aebb74571258a772e1820f157121"
+
+[exercises.part03-31_print_many_times]
+id = 306297
+checksum = "3fcd0bc198da4531c0ea2e7f814fe082"
+
+[exercises.part03-32_square_of_hashes]
+id = 306301
+checksum = "7f87d75f54abfe1dfae114cbc31f0cab"
+
+[exercises.part03-33_chessboard]
+id = 306308
+checksum = "95784ad888241060c0ae308907d6062e"
+
+[exercises.part03-34_word_squared]
+id = 306293
+checksum = "17be1adb5411dcc8ad98b94e9df0a484"
+
+[exercises.part04-01_hello_visual_studio_code]
+id = 306356
+checksum = "914d5ec210005a85b2e209cb9fd3ecd1"
+
+[exercises.part04-02_line]
+id = 306351
+checksum = "8f3e2a6d3b05017ddb353b9dd30e2916"
+
+[exercises.part04-03_box_of_hashes]
+id = 306388
+checksum = "e2344900b9027bdeaf682e8317c05541"
+
+[exercises.part04-04_square_of_hashes]
+id = 306382
+checksum = "d9d8d94bed3d8fbbafa457dc3269c51a"
+
+[exercises.part04-05_square]
+id = 306358
+checksum = "1a9fdf76cc976fff65d9d3a00fa628ce"
+
+[exercises.part04-06_triangle]
+id = 306367
+checksum = "0504289dc919e12378bec88f1e9f6b29"
+
+[exercises.part04-07_shape]
+id = 306381
+checksum = "1d7b0fcc5dfca98367f4d35c00dabbe1"
+
+[exercises.part04-08_spruce]
+id = 306363
+checksum = "0d85eb4acfc6e0188f644070453938cc"
+
+[exercises.part04-09_greatest_number]
+id = 306378
+checksum = "0147b6c047ecd9ad57093aa7ec4cf7c4"
+
+[exercises.part04-10_same_characters]
+id = 306387
+checksum = "c04232a3b25b64d7ff41bfc4c06c0642"
+
+[exercises.part04-11_first_second_last]
+id = 306369
+checksum = "cd0025ff4dd5398dac11a58c46e114ad"
+
+[exercises.part04-12_change_value_of_item]
+id = 306379
+checksum = "f132e43b40eb73c19903861d29d1ad88"
+
+[exercises.part04-13_add_items_to_list]
+id = 306386
+checksum = "a8a3ff41e825a3c0e2e37e8211147da5"
+
+[exercises.part04-14_addition_and_removal]
+id = 306360
+checksum = "eadc8c732eceae6d18e5d3b59baeabfc"
+
+[exercises.part04-15_same_word_twice]
+id = 306368
+checksum = "fe47d1a7f039e320ab31315b54f41e25"
+
+[exercises.part04-16_list_twice]
+id = 306357
+checksum = "a5b8cd167834ad1a40afde3cc49771ae"
+
+[exercises.part04-17_length_of_list]
+id = 306353
+checksum = "93f01fb86508df8e1593faf8f75ddb75"
+
+[exercises.part04-18_mean]
+id = 306364
+checksum = "f0466f1991de9c3db00789f82b9a1c17"
+
+[exercises.part04-19_range_of_list]
+id = 306362
+checksum = "9bb5bd6457e892061b0e7f240cbf976e"
+
+[exercises.part04-20_star_studded]
+id = 306380
+checksum = "4bb5153b48c4ef5bce600247ef8e366f"
+
+[exercises.part04-21_negative_to_positive]
+id = 306385
+checksum = "239ad442ed484e0b5493180ff8c2f8d2"
+
+[exercises.part04-22_list_of_stars]
+id = 306361
+checksum = "6d19315499f7a28b0b0889da3009a649"
+
+[exercises.part04-23_anagrams]
+id = 306384
+checksum = "a53b024139b4793af0353f7536790425"
+
+[exercises.part04-24_palindromes]
+id = 306377
+checksum = "42e787c35ab5153a3b153f0c373cb568"
+
+[exercises.part04-25_sum_of_positives]
+id = 306375
+checksum = "1fe14ad751d7c70de452fae05886f914"
+
+[exercises.part04-26_even_numbers]
+id = 306373
+checksum = "ff94e35d6b677477a2b1608f5e22589a"
+
+[exercises.part04-27_sum_of_lists]
+id = 306374
+checksum = "8c3e1eb7e96e15b3c1c34cbc1c1a9c8c"
+
+[exercises.part04-28_distinct_numbers]
+id = 306366
+checksum = "1b44f7e6ba7f4821566fc3cd764d75fd"
+
+[exercises.part04-29_length_of_longest]
+id = 306352
+checksum = "f4ca93249d4d9b09252c6f047921f2d0"
+
+[exercises.part04-30_shortest_in_list]
+id = 306365
+checksum = "9a218c3de1ccf93a87d1784f188e3d1b"
+
+[exercises.part04-31_all_longest_in_list]
+id = 306359
+checksum = "43d2fd961e454effb6d300a8935647e9"
+
+[exercises.part04-32_integers_to_strings]
+id = 306354
+checksum = "6d55e564701bef4da6bbac21b55fe2e5"
+
+[exercises.part04-33_everything_reversed]
+id = 306371
+checksum = "573528e2be2c723f95960a10709a81d6"
+
+[exercises.part04-34_most_common_character]
+id = 306383
+checksum = "5bf87be93e37895897f6927d8f1985c1"
+
+[exercises.part04-35_no_vowels_allowed]
+id = 306370
+checksum = "3416dae84aea4bdbc7dcdca9b046f68f"
+
+[exercises.part04-36_no_shouting_allowed]
+id = 306372
+checksum = "52158dc06dd9a7caf635528379c8e2a7"
+
+[exercises.part04-37_neighbours_in_list]
+id = 306376
+checksum = "8be2192284a7742bd34787d73f717d2b"
+
+[exercises.part04-38_grade_statistics]
+id = 306355
+checksum = "e1984de59716303252ba1ec8fa02d90e"
