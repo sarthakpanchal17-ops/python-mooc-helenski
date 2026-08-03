@@ -12,7 +12,7 @@ This repository contains my solutions to the University of Helsinki Python Progr
 - ⬜ Part 6
 - ⬜ Part 7
 
-## Skills Learned
+## Topics Covered
 
 - Variables
 - Input & Output
@@ -26,3 +26,9 @@ This repository contains my solutions to the University of Helsinki Python Progr
 ## Goal
 
 I'm completing this course before starting my Computer Engineering degree to build strong Python fundamentals.
+
+## Repository Structure
+
+Each folder corresponds to one exercise from the University of Helsinki Python Programming MOOC.
+
+The folder names follow the official exercise numbering used in the course.
